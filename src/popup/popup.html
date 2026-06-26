@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <link rel="stylesheet" href="popup.css"/>
+</head>
+<body>
+  <div class="popup">
+    <div class="header">
+      <span class="logo">🎲</span>
+      <span class="title">Word Bingo</span>
+    </div>
+
+    <div class="status" id="status">Menunggu...</div>
+
+    <div class="grid-section">
+      <label class="section-label">Kata-kata Bingo (3×3)</label>
+      <div class="word-grid" id="wordGrid">
+        <input class="word-input" id="word0" type="text" placeholder="Kata 1" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word1" type="text" placeholder="Kata 2" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word2" type="text" placeholder="Kata 3" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word3" type="text" placeholder="Kata 4" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word4" type="text" placeholder="Kata 5" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word5" type="text" placeholder="Kata 6" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word6" type="text" placeholder="Kata 7" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word7" type="text" placeholder="Kata 8" autocomplete="off" spellcheck="false"/>
+        <input class="word-input" id="word8" type="text" placeholder="Kata 9" autocomplete="off" spellcheck="false"/>
+      </div>
+    </div>
+
+    <div class="key-section">
+      <label class="section-label">Groq API Key</label>
+      <input class="key-input" id="groqKey" type="password" placeholder="gsk_..." autocomplete="off"/>
+      <div class="key-hint" id="keyHint"></div>
+    </div>
+
+    <button class="toggle-btn" id="toggleBtn" disabled>🎲 Mulai Bingo</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
